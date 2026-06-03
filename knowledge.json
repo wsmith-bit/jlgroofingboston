@@ -1,0 +1,1319 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Local Business Page Generator",
+  "description": "AI-optimized local business pages with unique content and complete SEO",
+  "url": "https://jlgroofingboston.com",
+  "dateModified": "2026-06-03T15:25:46.435Z",
+  "inLanguage": "en-US",
+  "pages": [
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/belmont-ma-02478",
+      "name": "Belmont, Massachusetts",
+      "location": {
+        "city": "Belmont",
+        "state": "Massachusetts",
+        "zip": "02478",
+        "coordinates": {
+          "lat": 42.39602,
+          "lon": -71.17955
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/canton-ma-02021",
+      "name": "Canton, Massachusetts",
+      "location": {
+        "city": "Canton",
+        "state": "Massachusetts",
+        "zip": "02021",
+        "coordinates": {
+          "lat": 42.17504,
+          "lon": -71.12645
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/newton-ma-02460",
+      "name": "Newton, Massachusetts",
+      "location": {
+        "city": "Newton",
+        "state": "Massachusetts",
+        "zip": "02460",
+        "coordinates": {
+          "lat": 42.35206,
+          "lon": -71.20835
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/south-easton-ma-02375",
+      "name": "South Easton, Massachusetts",
+      "location": {
+        "city": "South Easton",
+        "state": "Massachusetts",
+        "zip": "02375",
+        "coordinates": {
+          "lat": 42.01954,
+          "lon": -71.10381
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/saugus-ma-01906",
+      "name": "Saugus, Massachusetts",
+      "location": {
+        "city": "Saugus",
+        "state": "Massachusetts",
+        "zip": "01906",
+        "coordinates": {
+          "lat": 42.46922,
+          "lon": -71.01299
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/danvers-ma-01937",
+      "name": "Danvers, Massachusetts",
+      "location": {
+        "city": "Danvers",
+        "state": "Massachusetts",
+        "zip": "01937",
+        "coordinates": {
+          "lat": 42.58579,
+          "lon": -70.98406
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/newton-ma-02461",
+      "name": "Newton, Massachusetts",
+      "location": {
+        "city": "Newton",
+        "state": "Massachusetts",
+        "zip": "02461",
+        "coordinates": {
+          "lat": 42.31693,
+          "lon": -71.20875
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/carlisle-ma-01741",
+      "name": "Carlisle, Massachusetts",
+      "location": {
+        "city": "Carlisle",
+        "state": "Massachusetts",
+        "zip": "01741",
+        "coordinates": {
+          "lat": 42.53001,
+          "lon": -71.35128
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/newton-ma-02464",
+      "name": "Newton, Massachusetts",
+      "location": {
+        "city": "Newton",
+        "state": "Massachusetts",
+        "zip": "02464",
+        "coordinates": {
+          "lat": 42.31274,
+          "lon": -71.21981
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/newton-ma-02458",
+      "name": "Newton, Massachusetts",
+      "location": {
+        "city": "Newton",
+        "state": "Massachusetts",
+        "zip": "02458",
+        "coordinates": {
+          "lat": 42.35294,
+          "lon": -71.18763
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/wellesley-ma-02481",
+      "name": "Wellesley, Massachusetts",
+      "location": {
+        "city": "Wellesley",
+        "state": "Massachusetts",
+        "zip": "02481",
+        "coordinates": {
+          "lat": 42.31064,
+          "lon": -71.27779
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/humarock-ma-02047",
+      "name": "Humarock, Massachusetts",
+      "location": {
+        "city": "Humarock",
+        "state": "Massachusetts",
+        "zip": "02047",
+        "coordinates": {
+          "lat": 42.14582,
+          "lon": -70.69603
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/cambridge-ma-02139",
+      "name": "Cambridge, Massachusetts",
+      "location": {
+        "city": "Cambridge",
+        "state": "Massachusetts",
+        "zip": "02139",
+        "coordinates": {
+          "lat": 42.36224,
+          "lon": -71.10253
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/ashland-ma-01721",
+      "name": "Ashland, Massachusetts",
+      "location": {
+        "city": "Ashland",
+        "state": "Massachusetts",
+        "zip": "01721",
+        "coordinates": {
+          "lat": 42.25726,
+          "lon": -71.46867
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/reading-ma-01867",
+      "name": "Reading, Massachusetts",
+      "location": {
+        "city": "Reading",
+        "state": "Massachusetts",
+        "zip": "01867",
+        "coordinates": {
+          "lat": 42.53505,
+          "lon": -71.1055
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/hull-ma-02045",
+      "name": "Hull, Massachusetts",
+      "location": {
+        "city": "Hull",
+        "state": "Massachusetts",
+        "zip": "02045",
+        "coordinates": {
+          "lat": 42.28437,
+          "lon": -70.88266
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/raynham-ma-02767",
+      "name": "Raynham, Massachusetts",
+      "location": {
+        "city": "Raynham",
+        "state": "Massachusetts",
+        "zip": "02767",
+        "coordinates": {
+          "lat": 41.93939,
+          "lon": -71.05191
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/north-lakeville-ma-02347",
+      "name": "North Lakeville, Massachusetts",
+      "location": {
+        "city": "North Lakeville",
+        "state": "Massachusetts",
+        "zip": "02347",
+        "coordinates": {
+          "lat": 41.83101,
+          "lon": -70.9594
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/hanscom-afb-ma-01731",
+      "name": "Hanscom AFB, Massachusetts",
+      "location": {
+        "city": "Hanscom AFB",
+        "state": "Massachusetts",
+        "zip": "01731",
+        "coordinates": {
+          "lat": 42.46422,
+          "lon": -71.28202
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/carver-ma-02330",
+      "name": "Carver, Massachusetts",
+      "location": {
+        "city": "Carver",
+        "state": "Massachusetts",
+        "zip": "02330",
+        "coordinates": {
+          "lat": 41.87388,
+          "lon": -70.7563
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/medford-ma-02155",
+      "name": "Medford, Massachusetts",
+      "location": {
+        "city": "Medford",
+        "state": "Massachusetts",
+        "zip": "02155",
+        "coordinates": {
+          "lat": 42.42324,
+          "lon": -71.10878
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/beverly-ma-01965",
+      "name": "Beverly, Massachusetts",
+      "location": {
+        "city": "Beverly",
+        "state": "Massachusetts",
+        "zip": "01965",
+        "coordinates": {
+          "lat": 42.56294,
+          "lon": -70.82996
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/north-attleborough-town-ma-02760",
+      "name": "North Attleborough Town, Massachusetts",
+      "location": {
+        "city": "North Attleborough Town",
+        "state": "Massachusetts",
+        "zip": "02760",
+        "coordinates": {
+          "lat": 41.97004,
+          "lon": -71.33586
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/monponsett-ma-02350",
+      "name": "Monponsett, Massachusetts",
+      "location": {
+        "city": "Monponsett",
+        "state": "Massachusetts",
+        "zip": "02350",
+        "coordinates": {
+          "lat": 42.02043,
+          "lon": -70.84562
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/bridgewater-town-ma-02324",
+      "name": "Bridgewater Town, Massachusetts",
+      "location": {
+        "city": "Bridgewater Town",
+        "state": "Massachusetts",
+        "zip": "02324",
+        "coordinates": {
+          "lat": 41.97272,
+          "lon": -70.97498
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/sharon-ma-02067",
+      "name": "Sharon, Massachusetts",
+      "location": {
+        "city": "Sharon",
+        "state": "Massachusetts",
+        "zip": "02067",
+        "coordinates": {
+          "lat": 42.10778,
+          "lon": -71.18183
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/boston-ma-02128",
+      "name": "Boston, Massachusetts",
+      "location": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "zip": "02128",
+        "coordinates": {
+          "lat": 42.37324,
+          "lon": -71.01616
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/middleboro-ma-02346",
+      "name": "Middleboro, Massachusetts",
+      "location": {
+        "city": "Middleboro",
+        "state": "Massachusetts",
+        "zip": "02346",
+        "coordinates": {
+          "lat": 41.88034,
+          "lon": -70.87446
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/burlington-ma-01803",
+      "name": "Burlington, Massachusetts",
+      "location": {
+        "city": "Burlington",
+        "state": "Massachusetts",
+        "zip": "01803",
+        "coordinates": {
+          "lat": 42.5028,
+          "lon": -71.20147
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/west-concord-ma-01742",
+      "name": "West Concord, Massachusetts",
+      "location": {
+        "city": "West Concord",
+        "state": "Massachusetts",
+        "zip": "01742",
+        "coordinates": {
+          "lat": 42.46221,
+          "lon": -71.36504
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/maynard-ma-01754",
+      "name": "Maynard, Massachusetts",
+      "location": {
+        "city": "Maynard",
+        "state": "Massachusetts",
+        "zip": "01754",
+        "coordinates": {
+          "lat": 42.4264,
+          "lon": -71.45607
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/arlington-ma-02474",
+      "name": "Arlington, Massachusetts",
+      "location": {
+        "city": "Arlington",
+        "state": "Massachusetts",
+        "zip": "02474",
+        "coordinates": {
+          "lat": 42.42053,
+          "lon": -71.15666
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/foxborough-ma-02035",
+      "name": "Foxborough, Massachusetts",
+      "location": {
+        "city": "Foxborough",
+        "state": "Massachusetts",
+        "zip": "02035",
+        "coordinates": {
+          "lat": 42.06266,
+          "lon": -71.24613
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/milton-ma-02186",
+      "name": "Milton, Massachusetts",
+      "location": {
+        "city": "Milton",
+        "state": "Massachusetts",
+        "zip": "02186",
+        "coordinates": {
+          "lat": 42.23854,
+          "lon": -71.08464
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/boston-ma-02124",
+      "name": "Boston, Massachusetts",
+      "location": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "zip": "02124",
+        "coordinates": {
+          "lat": 42.28583,
+          "lon": -71.07114
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/melrose-ma-02176",
+      "name": "Melrose, Massachusetts",
+      "location": {
+        "city": "Melrose",
+        "state": "Massachusetts",
+        "zip": "02176",
+        "coordinates": {
+          "lat": 42.45561,
+          "lon": -71.05901
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/marshfield-ma-02050",
+      "name": "Marshfield, Massachusetts",
+      "location": {
+        "city": "Marshfield",
+        "state": "Massachusetts",
+        "zip": "02050",
+        "coordinates": {
+          "lat": 42.11443,
+          "lon": -70.71487
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/bedford-ma-01730",
+      "name": "Bedford, Massachusetts",
+      "location": {
+        "city": "Bedford",
+        "state": "Massachusetts",
+        "zip": "01730",
+        "coordinates": {
+          "lat": 42.4995,
+          "lon": -71.27799
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/weymouth-town-ma-02190",
+      "name": "Weymouth Town, Massachusetts",
+      "location": {
+        "city": "Weymouth Town",
+        "state": "Massachusetts",
+        "zip": "02190",
+        "coordinates": {
+          "lat": 42.16625,
+          "lon": -70.95253
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/marblehead-ma-01945",
+      "name": "Marblehead, Massachusetts",
+      "location": {
+        "city": "Marblehead",
+        "state": "Massachusetts",
+        "zip": "01945",
+        "coordinates": {
+          "lat": 42.49924,
+          "lon": -70.86348
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/winthrop-town-ma-02152",
+      "name": "Winthrop Town, Massachusetts",
+      "location": {
+        "city": "Winthrop Town",
+        "state": "Massachusetts",
+        "zip": "02152",
+        "coordinates": {
+          "lat": 42.37724,
+          "lon": -70.98115
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/newton-ma-02459",
+      "name": "Newton, Massachusetts",
+      "location": {
+        "city": "Newton",
+        "state": "Massachusetts",
+        "zip": "02459",
+        "coordinates": {
+          "lat": 42.31515,
+          "lon": -71.19174
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/weymouth-town-ma-02191",
+      "name": "Weymouth Town, Massachusetts",
+      "location": {
+        "city": "Weymouth Town",
+        "state": "Massachusetts",
+        "zip": "02191",
+        "coordinates": {
+          "lat": 42.24434,
+          "lon": -70.94378
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/stoughton-ma-02072",
+      "name": "Stoughton, Massachusetts",
+      "location": {
+        "city": "Stoughton",
+        "state": "Massachusetts",
+        "zip": "02072",
+        "coordinates": {
+          "lat": 42.1192,
+          "lon": -71.10189
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/needham-ma-02494",
+      "name": "Needham, Massachusetts",
+      "location": {
+        "city": "Needham",
+        "state": "Massachusetts",
+        "zip": "02494",
+        "coordinates": {
+          "lat": 42.29959,
+          "lon": -71.2317
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/wellesley-ma-02457",
+      "name": "Wellesley, Massachusetts",
+      "location": {
+        "city": "Wellesley",
+        "state": "Massachusetts",
+        "zip": "02457",
+        "coordinates": {
+          "lat": 42.29777,
+          "lon": -71.26887
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/wrentham-ma-02093",
+      "name": "Wrentham, Massachusetts",
+      "location": {
+        "city": "Wrentham",
+        "state": "Massachusetts",
+        "zip": "02093",
+        "coordinates": {
+          "lat": 42.05129,
+          "lon": -71.35522
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/attleboro-ma-02703",
+      "name": "Attleboro, Massachusetts",
+      "location": {
+        "city": "Attleboro",
+        "state": "Massachusetts",
+        "zip": "02703",
+        "coordinates": {
+          "lat": 41.93108,
+          "lon": -71.29499
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/wellesley-ma-02482",
+      "name": "Wellesley, Massachusetts",
+      "location": {
+        "city": "Wellesley",
+        "state": "Massachusetts",
+        "zip": "02482",
+        "coordinates": {
+          "lat": 42.29455,
+          "lon": -71.29859
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/lynnfield-ma-01940",
+      "name": "Lynnfield, Massachusetts",
+      "location": {
+        "city": "Lynnfield",
+        "state": "Massachusetts",
+        "zip": "01940",
+        "coordinates": {
+          "lat": 42.53523,
+          "lon": -71.03695
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/whitman-ma-02382",
+      "name": "Whitman, Massachusetts",
+      "location": {
+        "city": "Whitman",
+        "state": "Massachusetts",
+        "zip": "02382",
+        "coordinates": {
+          "lat": 42.08,
+          "lon": -70.93993
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/norwell-ma-02061",
+      "name": "Norwell, Massachusetts",
+      "location": {
+        "city": "Norwell",
+        "state": "Massachusetts",
+        "zip": "02061",
+        "coordinates": {
+          "lat": 42.16075,
+          "lon": -70.81772
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/boston-ma-02136",
+      "name": "Boston, Massachusetts",
+      "location": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "zip": "02136",
+        "coordinates": {
+          "lat": 42.25505,
+          "lon": -71.12662
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/braintree-town-ma-02184",
+      "name": "Braintree Town, Massachusetts",
+      "location": {
+        "city": "Braintree Town",
+        "state": "Massachusetts",
+        "zip": "02184",
+        "coordinates": {
+          "lat": 42.20386,
+          "lon": -71.0022
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/boston-ma-02127",
+      "name": "Boston, Massachusetts",
+      "location": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "zip": "02127",
+        "coordinates": {
+          "lat": 42.33455,
+          "lon": -71.03875
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/boston-ma-02131",
+      "name": "Boston, Massachusetts",
+      "location": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "zip": "02131",
+        "coordinates": {
+          "lat": 42.28392,
+          "lon": -71.12468
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/boston-ma-02132",
+      "name": "Boston, Massachusetts",
+      "location": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "zip": "02132",
+        "coordinates": {
+          "lat": 42.27931,
+          "lon": -71.16072
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/newton-ma-02466",
+      "name": "Newton, Massachusetts",
+      "location": {
+        "city": "Newton",
+        "state": "Massachusetts",
+        "zip": "02466",
+        "coordinates": {
+          "lat": 42.34541,
+          "lon": -71.24759
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/rockland-ma-02370",
+      "name": "Rockland, Massachusetts",
+      "location": {
+        "city": "Rockland",
+        "state": "Massachusetts",
+        "zip": "02370",
+        "coordinates": {
+          "lat": 42.1295,
+          "lon": -70.91002
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/scituate-ma-02066",
+      "name": "Scituate, Massachusetts",
+      "location": {
+        "city": "Scituate",
+        "state": "Massachusetts",
+        "zip": "02066",
+        "coordinates": {
+          "lat": 42.20129,
+          "lon": -70.76155
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/cordaville-ma-01772",
+      "name": "Cordaville, Massachusetts",
+      "location": {
+        "city": "Cordaville",
+        "state": "Massachusetts",
+        "zip": "01772",
+        "coordinates": {
+          "lat": 42.30144,
+          "lon": -71.5304
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/sudbury-ma-01776",
+      "name": "Sudbury, Massachusetts",
+      "location": {
+        "city": "Sudbury",
+        "state": "Massachusetts",
+        "zip": "01776",
+        "coordinates": {
+          "lat": 42.38456,
+          "lon": -71.42316
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/east-walpole-ma-02032",
+      "name": "East Walpole, Massachusetts",
+      "location": {
+        "city": "East Walpole",
+        "state": "Massachusetts",
+        "zip": "02032",
+        "coordinates": {
+          "lat": 42.15489,
+          "lon": -71.2155
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/holliston-ma-01746",
+      "name": "Holliston, Massachusetts",
+      "location": {
+        "city": "Holliston",
+        "state": "Massachusetts",
+        "zip": "01746",
+        "coordinates": {
+          "lat": 42.19775,
+          "lon": -71.44499
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/dover-ma-02030",
+      "name": "Dover, Massachusetts",
+      "location": {
+        "city": "Dover",
+        "state": "Massachusetts",
+        "zip": "02030",
+        "coordinates": {
+          "lat": 42.2366,
+          "lon": -71.28421
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/north-dighton-ma-02764",
+      "name": "North Dighton, Massachusetts",
+      "location": {
+        "city": "North Dighton",
+        "state": "Massachusetts",
+        "zip": "02764",
+        "coordinates": {
+          "lat": 41.8562,
+          "lon": -71.16022
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/rehoboth-ma-02769",
+      "name": "Rehoboth, Massachusetts",
+      "location": {
+        "city": "Rehoboth",
+        "state": "Massachusetts",
+        "zip": "02769",
+        "coordinates": {
+          "lat": 41.84394,
+          "lon": -71.24559
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/fayville-ma-01745",
+      "name": "Fayville, Massachusetts",
+      "location": {
+        "city": "Fayville",
+        "state": "Massachusetts",
+        "zip": "01745",
+        "coordinates": {
+          "lat": 42.29155,
+          "lon": -71.50101
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/west-bridgewater-ma-02379",
+      "name": "West Bridgewater, Massachusetts",
+      "location": {
+        "city": "West Bridgewater",
+        "state": "Massachusetts",
+        "zip": "02379",
+        "coordinates": {
+          "lat": 42.02139,
+          "lon": -71.0267
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/sherborn-ma-01770",
+      "name": "Sherborn, Massachusetts",
+      "location": {
+        "city": "Sherborn",
+        "state": "Massachusetts",
+        "zip": "01770",
+        "coordinates": {
+          "lat": 42.23416,
+          "lon": -71.37532
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/plainville-ma-02762",
+      "name": "Plainville, Massachusetts",
+      "location": {
+        "city": "Plainville",
+        "state": "Massachusetts",
+        "zip": "02762",
+        "coordinates": {
+          "lat": 42.01409,
+          "lon": -71.33642
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/taunton-ma-02718",
+      "name": "Taunton, Massachusetts",
+      "location": {
+        "city": "Taunton",
+        "state": "Massachusetts",
+        "zip": "02718",
+        "coordinates": {
+          "lat": 41.86902,
+          "lon": -71.01128
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/malden-ma-02148",
+      "name": "Malden, Massachusetts",
+      "location": {
+        "city": "Malden",
+        "state": "Massachusetts",
+        "zip": "02148",
+        "coordinates": {
+          "lat": 42.43048,
+          "lon": -71.05762
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/natick-ma-01760",
+      "name": "Natick, Massachusetts",
+      "location": {
+        "city": "Natick",
+        "state": "Massachusetts",
+        "zip": "01760",
+        "coordinates": {
+          "lat": 42.28436,
+          "lon": -71.34966
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/lexington-ma-02421",
+      "name": "Lexington, Massachusetts",
+      "location": {
+        "city": "Lexington",
+        "state": "Massachusetts",
+        "zip": "02421",
+        "coordinates": {
+          "lat": 42.438,
+          "lon": -71.23922
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/danvers-ma-01923",
+      "name": "Danvers, Massachusetts",
+      "location": {
+        "city": "Danvers",
+        "state": "Massachusetts",
+        "zip": "01923",
+        "coordinates": {
+          "lat": 42.57398,
+          "lon": -70.94923
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/walpole-ma-02081",
+      "name": "Walpole, Massachusetts",
+      "location": {
+        "city": "Walpole",
+        "state": "Massachusetts",
+        "zip": "02081",
+        "coordinates": {
+          "lat": 42.14689,
+          "lon": -71.25916
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/wakefield-ma-01880",
+      "name": "Wakefield, Massachusetts",
+      "location": {
+        "city": "Wakefield",
+        "state": "Massachusetts",
+        "zip": "01880",
+        "coordinates": {
+          "lat": 42.50348,
+          "lon": -71.06559
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/beverly-ma-01915",
+      "name": "Beverly, Massachusetts",
+      "location": {
+        "city": "Beverly",
+        "state": "Massachusetts",
+        "zip": "01915",
+        "coordinates": {
+          "lat": 42.56841,
+          "lon": -70.8647
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/stoneham-ma-02180",
+      "name": "Stoneham, Massachusetts",
+      "location": {
+        "city": "Stoneham",
+        "state": "Massachusetts",
+        "zip": "02180",
+        "coordinates": {
+          "lat": 42.47396,
+          "lon": -71.09705
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/peabody-ma-01960",
+      "name": "Peabody, Massachusetts",
+      "location": {
+        "city": "Peabody",
+        "state": "Massachusetts",
+        "zip": "01960",
+        "coordinates": {
+          "lat": 42.53374,
+          "lon": -70.97222
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/brookline-ma-02446",
+      "name": "Brookline, Massachusetts",
+      "location": {
+        "city": "Brookline",
+        "state": "Massachusetts",
+        "zip": "02446",
+        "coordinates": {
+          "lat": 42.3435,
+          "lon": -71.12179
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/hanover-ma-02339",
+      "name": "Hanover, Massachusetts",
+      "location": {
+        "city": "Hanover",
+        "state": "Massachusetts",
+        "zip": "02339",
+        "coordinates": {
+          "lat": 42.12241,
+          "lon": -70.85665
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/somerville-ma-02145",
+      "name": "Somerville, Massachusetts",
+      "location": {
+        "city": "Somerville",
+        "state": "Massachusetts",
+        "zip": "02145",
+        "coordinates": {
+          "lat": 42.39206,
+          "lon": -71.0895
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/waltham-ma-02453",
+      "name": "Waltham, Massachusetts",
+      "location": {
+        "city": "Waltham",
+        "state": "Massachusetts",
+        "zip": "02453",
+        "coordinates": {
+          "lat": 42.36918,
+          "lon": -71.24101
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/boston-ma-02130",
+      "name": "Boston, Massachusetts",
+      "location": {
+        "city": "Boston",
+        "state": "Massachusetts",
+        "zip": "02130",
+        "coordinates": {
+          "lat": 42.30823,
+          "lon": -71.11515
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/brockton-ma-02301",
+      "name": "Brockton, Massachusetts",
+      "location": {
+        "city": "Brockton",
+        "state": "Massachusetts",
+        "zip": "02301",
+        "coordinates": {
+          "lat": 42.07791,
+          "lon": -71.04223
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/plymouth-ma-02360",
+      "name": "Plymouth, Massachusetts",
+      "location": {
+        "city": "Plymouth",
+        "state": "Massachusetts",
+        "zip": "02360",
+        "coordinates": {
+          "lat": 41.87817,
+          "lon": -70.63089
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/newton-ma-02468",
+      "name": "Newton, Massachusetts",
+      "location": {
+        "city": "Newton",
+        "state": "Massachusetts",
+        "zip": "02468",
+        "coordinates": {
+          "lat": 42.32777,
+          "lon": -71.23142
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/everett-ma-02149",
+      "name": "Everett, Massachusetts",
+      "location": {
+        "city": "Everett",
+        "state": "Massachusetts",
+        "zip": "02149",
+        "coordinates": {
+          "lat": 42.40643,
+          "lon": -71.05446
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/cohasset-ma-02025",
+      "name": "Cohasset, Massachusetts",
+      "location": {
+        "city": "Cohasset",
+        "state": "Massachusetts",
+        "zip": "02025",
+        "coordinates": {
+          "lat": 42.23603,
+          "lon": -70.81906
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/needham-ma-02492",
+      "name": "Needham, Massachusetts",
+      "location": {
+        "city": "Needham",
+        "state": "Massachusetts",
+        "zip": "02492",
+        "coordinates": {
+          "lat": 42.27615,
+          "lon": -71.24387
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/salem-ma-01970",
+      "name": "Salem, Massachusetts",
+      "location": {
+        "city": "Salem",
+        "state": "Massachusetts",
+        "zip": "01970",
+        "coordinates": {
+          "lat": 42.51298,
+          "lon": -70.90266
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/north-billerica-ma-01862",
+      "name": "North Billerica, Massachusetts",
+      "location": {
+        "city": "North Billerica",
+        "state": "Massachusetts",
+        "zip": "01862",
+        "coordinates": {
+          "lat": 42.57427,
+          "lon": -71.29437
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/kingston-ma-02364",
+      "name": "Kingston, Massachusetts",
+      "location": {
+        "city": "Kingston",
+        "state": "Massachusetts",
+        "zip": "02364",
+        "coordinates": {
+          "lat": 41.98616,
+          "lon": -70.74823
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/cochituate-ma-01778",
+      "name": "Cochituate, Massachusetts",
+      "location": {
+        "city": "Cochituate",
+        "state": "Massachusetts",
+        "zip": "01778",
+        "coordinates": {
+          "lat": 42.3583,
+          "lon": -71.35895
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/north-easton-ma-02356",
+      "name": "North Easton, Massachusetts",
+      "location": {
+        "city": "North Easton",
+        "state": "Massachusetts",
+        "zip": "02356",
+        "coordinates": {
+          "lat": 42.05519,
+          "lon": -71.12071
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/chelsea-ma-02150",
+      "name": "Chelsea, Massachusetts",
+      "location": {
+        "city": "Chelsea",
+        "state": "Massachusetts",
+        "zip": "02150",
+        "coordinates": {
+          "lat": 42.39587,
+          "lon": -71.03251
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/hingham-ma-02043",
+      "name": "Hingham, Massachusetts",
+      "location": {
+        "city": "Hingham",
+        "state": "Massachusetts",
+        "zip": "02043",
+        "coordinates": {
+          "lat": 42.21678,
+          "lon": -70.88494
+        }
+      }
+    },
+    {
+      "url": "https://jlgroofingboston.com/slate-metal-roofing/medfield-ma-02052",
+      "name": "Medfield, Massachusetts",
+      "location": {
+        "city": "Medfield",
+        "state": "Massachusetts",
+        "zip": "02052",
+        "coordinates": {
+          "lat": 42.1848,
+          "lon": -71.30501
+        }
+      }
+    }
+  ],
+  "features": [
+    "AI-generated unique content",
+    "Complete SEO optimization",
+    "Schema.org structured data",
+    "Local business signals",
+    "Voice search optimization",
+    "FAQ schema markup"
+  ]
+}
